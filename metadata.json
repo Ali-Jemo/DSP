@@ -1,0 +1,7 @@
+{
+  "name": "DSP Labs: Image & Speech Analysis",
+  "description": "An interactive web application demonstrating the core principles of Digital Signal Processing (DSP) for both image and speech analysis. Explore filters, spectral analysis, and see how DSP powers modern AI applications.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
